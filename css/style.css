@@ -28,8 +28,9 @@ header {
     z-index: 100;
 }
 
-MENU {
-    color:#304050;
+a { 
+    text-decoration: none;
+    color: #333;
 }
 
 nav {
