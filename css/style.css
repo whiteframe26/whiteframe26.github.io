@@ -19,8 +19,8 @@ body {
     line-height: 1.6;
 }
 .ms {
-    hover {color:#6495ED}
-    active { color:#92B5D9}
+    a:hover {color:#6495ED}
+    a:active { color:#92B5D9}
 }
 header {
     background-color: var(--primary-color);
