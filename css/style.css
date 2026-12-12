@@ -2,7 +2,7 @@
 :root {
     --primary-color: #304050;
     --accent-color: #D87D64;
-    --bg-color: #BEC7CE;
+    --bg-color:  #f8f9fa;
     --text-color: #333;
 }
 
@@ -28,12 +28,9 @@ header {
     z-index: 100;
 }
 
-.MENU {
-    color: var(--primary-color);
-    background-color: white;
+MENU {
+    color:#304050;
 }
-
-
 
 nav {
     max-width: 800px;
