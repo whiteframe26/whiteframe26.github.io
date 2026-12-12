@@ -18,7 +18,10 @@ body {
     color: var(--text-color);
     line-height: 1.6;
 }
-
+ms {
+    hover {color:#6495ED}
+    active { color:#92B5D9}
+}
 header {
     background-color: var(--primary-color);
     color: white;
