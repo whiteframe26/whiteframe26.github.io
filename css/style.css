@@ -1,8 +1,8 @@
 /* css/style.css */
 :root {
-    --primary-color: #2c3e50;
-    --accent-color: #3498db;
-    --bg-color: #f8f9fa;
+    --primary-color: #304050;
+    --accent-color: #D87D64;
+    --bg-color: #BEC7CE;
     --text-color: #333;
 }
 
@@ -30,7 +30,7 @@ header {
 
 .MENU {
     color: var(--primary-color);
-    
+    background-color: white;
 }
 
 
