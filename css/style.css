@@ -28,6 +28,13 @@ header {
     z-index: 100;
 }
 
+.MENU {
+    color: var(--primary-color);
+    
+}
+
+
+
 nav {
     max-width: 800px;
     margin: 0 auto;
@@ -54,7 +61,7 @@ nav a:hover {
 }
 
 .container {
-    max-width: 800px;
+    max-width: 600px;
     margin: 0 auto;
     padding: 0 20px;
 }
